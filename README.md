@@ -7,14 +7,14 @@ Un moteur commun — prospects/clients, pipeline, conversations, devis à valide
 documents, échéances/rappels, factures et paiements Mobile Money en suivi, exports CSV —
 et des **modèles par métier** :
 
-| Métier | Module | Exemple |
+| Métier | Menu Pilotor | Exemple |
 |---|---|---|
-| Cabinet comptable | **Cabinetor** (pilote) | CEFC : IGS / Réel / Performance, contrat mensuel ou mission payée avant démarrage |
-| Commerce / boutique | Venditor | Commandes WhatsApp, livraison |
-| Restaurant | Restor | Réservations, commandes |
-| Formateur / communauté | Communitor | Accès payant assisté, renouvellements |
+| Cabinet comptable | **Pilot Cabinet** (menu pilote) | CEFC : IGS / Réel / Performance, contrat mensuel ou mission payée avant démarrage |
+| Commerce / boutique | Pilot Vente | Commandes WhatsApp, livraison |
+| Restaurant | Pilot Resto | Réservations, commandes |
+| Formateur / communauté | Pilot Pass | Accès payant assisté, renouvellements |
 
-> Pilotor est la marque du produit tout-en-un (famille Viraltor / Olikartor) : le cœur du nom, c'est « pilote », avec la terminaison en **-or**. Tous ses modules portent cette identité : **Cabinetor** (cabinets comptables, module pilote), **Venditor** (commerce), **Restor** (restaurants) et **Communitor** (formateurs et communautés). Cabinetor n'est que le module cabinet ; le produit est le moteur général, adaptable à n'importe quelle entreprise.
+> Pilotor est la marque du produit tout-en-un (famille Viraltor / Olikartor). Le cœur de son identité, c'est **« Pilot »** — l'application qui pilote ; **« -or »** n'est que la terminaison de la marque de l'entreprise créatrice, pas un suffixe à mettre partout. Les métiers sont donc des **menus de Pilotor**, pas des SaaS ou applications séparées : **Pilot Cabinet** (cabinets comptables, menu pilote), **Pilot Vente** (commerce), **Pilot Resto** (restaurants) et **Pilot Pass** (formateurs et communautés). Pilot Cabinet n'est que le menu cabinet ; le produit est le moteur général, adaptable à n'importe quelle entreprise. Et quand une entreprise crée son compte, elle garde **son propre nom** : les menus Pilot ne changent pas, l'identité de l'entreprise cliente n'est pas absorbée par la marque.
 
 ## État de cette version (v0.1)
 
