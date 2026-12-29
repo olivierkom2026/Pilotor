@@ -1,20 +1,21 @@
-:root{--bg:#0b1220;--panel:#111c30;--panel2:#16233c;--text:#eef3fb;--muted:#9fb0c9;--accent:#22c7a9;--accent2:#2f7df6;--gold:#e8b84b;--danger:#ff7a7a;--border:#24344f}
-*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+/* Pilotor — identité visuelle : vert profond (pilotage, WhatsApp), accent menthe, touche dorée sur le « or » */
+:root{--bg:#06120d;--panel:#0c1f16;--panel2:#12301f;--text:#eef7f1;--muted:#9fc4ae;--accent:#2ee6a8;--accent2:#e8b84b;--gold:#e8b84b;--danger:#ff8a8a;--border:#1d4030}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:radial-gradient(1100px 500px at 85% -10%,#14532d55,transparent),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--accent)}
 .wrap{max-width:1180px;margin:0 auto;padding:16px}
-header.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 0}
-.logo{font-size:22px;font-weight:800}.logo span{color:var(--accent)}
-.banner{background:#3a2f10;border:1px solid var(--gold);color:#ffe9b0;border-radius:12px;padding:10px 14px;font-size:14px;margin:8px 0 16px}
+header.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 18px;margin-top:10px;background:linear-gradient(120deg,#0a2e1f,#0c1f16 60%);border:1px solid var(--border);border-radius:16px}
+.logo{font-size:26px;font-weight:800;letter-spacing:.2px}.logo span{color:var(--accent2)}
+.banner{background:#2e2a10;border:1px solid var(--gold);color:#ffe9b0;border-radius:12px;padding:10px 14px;font-size:14px;margin:14px 0 16px}
 .grid{display:grid;gap:14px}.grid.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px}
-.card h3{margin:0 0 8px;font-size:16px}.big{font-size:28px;font-weight:800}
+.card h3{margin:0 0 8px;font-size:16px}.big{font-size:28px;font-weight:800;color:var(--accent)}
 .muted{color:var(--muted);font-size:13px}
 nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 button,.btn{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 12px;cursor:pointer;font-size:14px}
-button:hover{border-color:var(--accent)}button.active{background:var(--accent);color:#04231c;font-weight:700;border-color:var(--accent)}
-button.primary{background:var(--accent);color:#04231c;font-weight:700;border-color:var(--accent)}
+button:hover{border-color:var(--accent)}button.active{background:var(--accent);color:#03251a;font-weight:700;border-color:var(--accent)}
+button.primary{background:var(--accent);color:#03251a;font-weight:700;border-color:var(--accent)}
 button:disabled{opacity:.45;cursor:not-allowed}
-input,select,textarea{background:#0d1729;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 11px;font-size:14px;width:100%}
+input,select,textarea{background:#08170f;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:9px 11px;font-size:14px;width:100%}
 label{font-size:13px;color:var(--muted);display:block;margin:8px 0 4px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1;min-width:140px}.row>.shrink{flex:0 0 auto}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--border);vertical-align:top}
@@ -23,10 +24,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .chat{display:flex;flex-direction:column;gap:8px;max-height:380px;overflow:auto;padding:6px 0}
 .msg{max-width:80%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.45}
 .msg.in{background:var(--panel2);align-self:flex-start;border-bottom-left-radius:4px}
-.msg.out{background:#0e4d3f;align-self:flex-end;border-bottom-right-radius:4px}
+.msg.out{background:#075e54;align-self:flex-end;border-bottom-right-radius:4px}
 .pipeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 .col{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:12px;min-height:120px}
 .col h4{margin:0 0 10px;font-size:14px;color:var(--muted)}
 .mini{background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px}
-footer{color:var(--muted);font-size:13px;padding:26px 0;line-height:1.6}
+footer{color:var(--muted);font-size:13px;padding:26px 0;line-height:1.6;border-top:1px solid var(--border);margin-top:18px}
 @media(max-width:640px){.msg{max-width:92%}table{font-size:13px}.wrap{padding:12px}}

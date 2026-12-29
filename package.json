@@ -4,7 +4,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
-  "description": "Pilotor — ton business piloté depuis WhatsApp. SaaS WhatsApp Business multi-métiers pour PME : prospects/clients, devis, rendez-vous, documents, échéances et paiements Mobile Money en suivi. Modules : OliCabinet, OliVente, OliPass.",
+  "description": "Pilotor — ton business piloté depuis WhatsApp. SaaS WhatsApp Business multi-métiers pour PME : prospects/clients, devis, rendez-vous, documents, échéances et paiements Mobile Money en suivi. Modules : Cabinetor, Venditor, Restor, Communitor.",
   "engines": {
     "node": ">=18.18"
   },

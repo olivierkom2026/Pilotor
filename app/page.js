@@ -87,11 +87,11 @@ export default function Page() {
       <header className="top">
         <div>
           <div className="logo">Pilot<span>or</span></div>
-          <div className="muted">Moteur WhatsApp Business multi-métiers — {tpl.module} : {tpl.label}</div>
+          <div className="muted">Ton business piloté depuis WhatsApp — module {tpl.module} · {tpl.label}</div>
         </div>
         <div className="row shrink">
           <select value={biz} onChange={(e) => { setBiz(e.target.value); setSelContact(null); }} aria-label="Choisir le métier">
-            {Object.values(TEMPLATES).map((t) => <option key={t.id} value={t.id}>{t.label} ({t.module})</option>)}
+            {Object.values(TEMPLATES).map((t) => <option key={t.id} value={t.id}>{t.module} — {t.label}</option>)}
           </select>
         </div>
       </header>
@@ -263,7 +263,7 @@ export default function Page() {
       )}
 
       <footer>
-        Pilotor — ton business piloté depuis WhatsApp, version autonome v0.1. Moteur commun multi-métiers ; OliCabinet est le module pilote cabinet comptable (CEFC), OliVente le commerce/restaurant, OliPass les formateurs/communautés.
+        Pilotor — ton business piloté depuis WhatsApp, version autonome v0.1. Moteur commun multi-métiers ; Cabinetor pilote les cabinets comptables (CEFC), Venditor le commerce, Restor les restaurants, Communitor les formateurs et communautés.
         Mode démo sans base de données : les données vivent dans ce navigateur. Branchez Supabase (voir README) pour le multi-entreprise réel.
         Aucun envoi WhatsApp réel : la connexion officielle Meta viendra via un fournisseur partenaire, avec accord des contacts (opt-in).
       </footer>

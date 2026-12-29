@@ -9,12 +9,12 @@ et des **modèles par métier** :
 
 | Métier | Module | Exemple |
 |---|---|---|
-| Cabinet comptable | **OliCabinet** (pilote) | CEFC : IGS / Réel / Performance, contrat mensuel ou mission payée avant démarrage |
-| Commerce / boutique | OliVente | Commandes WhatsApp, livraison |
-| Restaurant | OliVente Resto | Réservations, commandes |
-| Formateur / communauté | OliPass | Accès payant assisté, renouvellements |
+| Cabinet comptable | **Cabinetor** (pilote) | CEFC : IGS / Réel / Performance, contrat mensuel ou mission payée avant démarrage |
+| Commerce / boutique | Venditor | Commandes WhatsApp, livraison |
+| Restaurant | Restor | Réservations, commandes |
+| Formateur / communauté | Communitor | Accès payant assisté, renouvellements |
 
-> Pilotor est la marque du produit tout-en-un (famille Viraltor / Olikartor). OliCabinet, OliVente et OliPass sont ses modules métier internes ; OliCabinet n'est que le module cabinet. Le produit est le moteur général, adaptable à n'importe quelle entreprise.
+> Pilotor est la marque du produit tout-en-un (famille Viraltor / Olikartor) : le cœur du nom, c'est « pilote », avec la terminaison en **-or**. Tous ses modules portent cette identité : **Cabinetor** (cabinets comptables, module pilote), **Venditor** (commerce), **Restor** (restaurants) et **Communitor** (formateurs et communautés). Cabinetor n'est que le module cabinet ; le produit est le moteur général, adaptable à n'importe quelle entreprise.
 
 ## État de cette version (v0.1)
 
